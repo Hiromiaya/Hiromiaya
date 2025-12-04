@@ -1,16 +1,31 @@
-## Hi there 👋
+# Olá, me chamo Isaac Alessandro Andrade Medeiros
 
-<!--
-**Hiromiaya/Hiromiaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sou estudante de Ciência da Computação
 
-Here are some ideas to get you started:
+### Primeiro período
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+----------------------------------------------------------------------------------------------------------------
+
+## Sobre mim
+
+Gosto muito de programar e principalmente tenho interesse em IA, quero aprender a estrutura das IA e me aprimorar nessa area
+
+* **Linguagem principal:** Python (Foco em IA e Estrutura de dados)
+* **Ferramentas:** Atualmente uso o vscode para todas as minhas programacoes
+
+## Objetivos atuais
+
+* Melhorar meu conhecimento em python e aprender mais uma nova linguagem
+* Aprender o basico para criacao de um site
+
+## Objetivos futuros
+
+* Aprender outras linguagens de programacao
+* Entrar no ramo de Machine learning
+
+## Meus perfis
+
+| Plataforma | Link |
+| ---------- | ---- |
+|**linkedin**|  [Visite o meu linkedin](https://www.linkedin.com/in/isaac-alessandro-b58941398/) |
+|**Email**| <hiromiaya1227@gmail.com> |
